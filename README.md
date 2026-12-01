@@ -70,7 +70,7 @@ The two files are joined on the movie id (`id` in movies, `movie_id` in credits)
 
 ## 🧹 Step 1: Data Understanding & Cleaning
 
-Notebook: [`movie_ratings_step1_cleaning.ipynb`](movie_ratings_step1_cleaning.ipynb)
+Notebook: [`movie_cleaning.ipynb`](movie_cleaning.ipynb)
 
 ### Result in numbers
 
@@ -125,7 +125,7 @@ Notebook: [`movie_ratings_step1_cleaning.ipynb`](movie_ratings_step1_cleaning.ip
 ```python
 import pandas as pd
 
-movies = pd.read_csv("processed/tmdb_movies_clean.csv", parse_dates=["release_date"])
+movies = pd.read_csv("cleaning/movies_clean.csv", parse_dates=["release_date"])
 
 # list columns are text separated by "|"
 movies["genre_list"] = movies["genres"].str.split("|")
@@ -151,16 +151,16 @@ movie-ratings-prediction-insights/
 ├── raw/                                   # Original Kaggle files, not modified
 │   ├── tmdb_5000_movies.csv
 │   └── tmdb_5000_credits.csv
-├── processed/
-│   └── tmdb_movies_clean.csv              # Clean dataset (4,741 rows x 22 columns)
-├── movie_ratings_step1_cleaning.ipynb     # Step 1: data understanding and cleaning
+├── cleaning/
+│   └── movies_clean.csv              # Clean dataset (4,741 rows x 22 columns)
+├── movie_cleaning.ipynb     # Step 1: data understanding and cleaning
 ├── requirements.txt
 ├── .gitignore
 ├── LICENSE
 └── README.md
 ```
 
-Keep `raw/` and `processed/` next to the notebook, because the notebook reads and writes them with relative paths.
+Keep `raw/` and `cleaning/` next to the notebook, because the notebook reads and writes them with relative paths.
 
 ---
 
@@ -188,7 +188,7 @@ It also runs in Google Colab: upload the notebook together with the `raw/` and `
 
 | # | Member | Role |
 |---|--------|------|
-| 1 | Nader Mostafa | _add role_ |
+| 1 | Nader Mostafa | Cleaning |
 | 2 | Youssef Ibrahim | _add role_ |
 | 3 | Youssef Ehab | _add role_ |
 | 4 | Hana Hamam | _add role_ |
