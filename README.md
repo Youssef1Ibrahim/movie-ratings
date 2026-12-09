@@ -79,7 +79,7 @@ Notebook: [`movie_cleaning.ipynb`](movie_cleaning.ipynb)
 | After merging movies and credits | 4,803 | 22 |
 | **After cleaning (final)** | **4,741** | **22** |
 
-62 rows were removed: 61 movies with `vote_count = 0` (no rating information) and 1 movie without a release date. No rows were lost in the merge.
+62 rows were removed, all of them movies with `vote_count = 0` (no rating information). No rows were lost in the merge.
 
 ### What was done
 
