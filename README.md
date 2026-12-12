@@ -192,7 +192,7 @@ It also runs in Google Colab: upload the notebook together with the `raw/` and `
 | 2 | Youssef Ibrahim | _add role_ |
 | 3 | Youssef Ehab | _add role_ |
 | 4 | Hana Hamam | _add role_ |
-| 5 | Naja Mahmoud | _add role_ |
+| 5 | Naja Mahmoud | Statistical Modeling |
 | 6 | Nada Ahmed | _add role_ |
 | 7 | Hana Mohamed | _add role_ |
 
